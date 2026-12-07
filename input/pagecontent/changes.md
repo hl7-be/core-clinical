@@ -1,6 +1,6 @@
 This provides a list of changes to the Core Clinical specification since its initial release
 
-**2026-12-10 v1.5.0 - eHealth Platform Federal Core Clinical Profiles** based on FHIR R4
+**2026-12-11 v1.5.0 - eHealth Platform Federal Core Clinical Profiles** based on FHIR R4
 
 *   [Release notes on GitHub](https://github.com/hl7-be/core-clinical/releases/tag/v1.5.0)
 
