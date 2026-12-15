@@ -4,7 +4,7 @@ This page provides a list of download packages that may be helpful for implement
 If you are working offline, you'll need to look up the corresponding page in your local copy when navigating such
 links.
 
-Download the entire implementation guide for local browsing [here](full-ig.zip).  
+Download the entire implementation guide for local browsing [here](../full-ig.zip).  
 
 Download the FHIR core specification [here]({{site.data.fhir.path}}fhir-spec.zip).  
 
